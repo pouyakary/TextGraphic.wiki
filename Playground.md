@@ -1,6 +1,4 @@
-# TextKit Playground (REPL)
-
-The playground is an interactive REPL with auto-complete suggestions and result previews. 
+The playground is an interactive REPL with auto-complete suggestions and result previews that you can use to play around with TextKit and test your ideas in. It is always loaded with TextKit and shortcuts and provides some good debugging views for you so that you can easily see what is going right or wrong.
 
 ![Screenshot showing the TextKit Playground](https://user-images.githubusercontent.com/2157285/124616367-425acf00-de8b-11eb-8b0a-a1a3994a61fe.png)
 
