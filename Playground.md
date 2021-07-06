@@ -6,11 +6,17 @@ The playground is an interactive REPL with auto-complete suggestions and result 
 
 ## Box Preview Environment 
 
+The playground previews the results of your inputs right away. The value is mostly rendered in bold format whereas the type is indicated after a slash. For class instances the type is instance and the value becomes the name of the class:
+
+![An screenshot of Playground that renders different types along the value](https://user-images.githubusercontent.com/2157285/124649656-05540400-deae-11eb-8f2c-bc086d89a52f.png)
+
+
 ## Environment Context
 
 - __The `$` Renderer__<br> Its environment has a constant `$` that represents a local _ANSI Terminal Style Renderer_ as a shortcut for working with the ViewProtocol classes. Also if you use the `$`, the playground previews it for you with some debugging tools (the preview shows the bounds of the view as well as a bullet point that shows the baseline).
 
 - __TextKit Namespace__ <br> What is inside of `TextKit` can be accessed without the `TextKit` namespace inside of the playground. So you write something like `new CanvasView( 20, 10, $ )` and it works. 
+
 
 - __Math Namespace__ <br> Just like the `TextKit` you can easily access the `Math` functions without the `Math.` in the first of them. So you can write things like `sqrt(abs(floor(-4 / 3)))`
 
@@ -33,3 +39,5 @@ The playground is an interactive REPL with auto-complete suggestions and result 
 ## once installed you can run the app via
 % textkit
 ```
+
+__NOTE__ <br> Keep in mind that the environment is also for testing the development of the TextKit itself. So if you have the TypeScript compiler at the watch mode, then each time you enter into the playground you'll get the latest build.
