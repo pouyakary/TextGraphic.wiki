@@ -2,12 +2,15 @@ The playground is an interactive REPL with auto-complete suggestions and result 
 
 ![Screenshot showing the TextKit Playground](https://user-images.githubusercontent.com/2157285/124616367-425acf00-de8b-11eb-8b0a-a1a3994a61fe.png)
 
+<br>
+
 ## Box Preview Environment 
 
 The playground previews the results of your inputs right away. The value is mostly rendered in bold format whereas the type is indicated after a slash. For class instances the type is instance and the value becomes the name of the class:
 
 ![An screenshot of Playground that renders different types along the value](https://user-images.githubusercontent.com/2157285/124649656-05540400-deae-11eb-8f2c-bc086d89a52f.png)
 
+<br>
 
 ## Environment Context
 
@@ -18,12 +21,15 @@ The playground previews the results of your inputs right away. The value is most
 
 - __Math Namespace__ <br> Just like the `TextKit` you can easily access the `Math` functions without the `Math.` in the first of them. So you can write things like `sqrt(abs(floor(-4 / 3)))`
 
+<br>
 
 ## Commands
 
 - `.exit` gets out of the app
 - `.clean` cleans the screen
 - `.clear` cleans up and resets the context
+
+<br>
 
 ## Installation
 
